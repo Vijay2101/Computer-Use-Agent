@@ -1,0 +1,8 @@
+{
+    "task_id": "T1",
+    "goal": "Search for 'Python' on Wikipedia",
+    "success": true,
+    "judge_raw_output": "YES",
+    "total_steps": 19,
+    "timestamp": "2026-01-19T20:18:22.076961"
+}

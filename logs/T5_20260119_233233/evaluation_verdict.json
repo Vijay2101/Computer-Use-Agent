@@ -1,0 +1,9 @@
+{
+    "task_id": "T5",
+    "goal": "Open a new browser tab and search Future AGI website and open home page.",
+    "success": true,
+    "judge_raw_output": "YES - The correct website, \"Future AGI,\" is visible on the homepage.",
+    "total_steps": 17,
+    "timestamp": "2026-01-19T23:34:20.445407",
+    "final_screenshot": "logs/T5_20260119_233233/judge_final_state.png"
+}

@@ -1,0 +1,9 @@
+{
+    "task_id": "T8",
+    "goal": "Search for 'top 10 movies of 2024' and click on the first link.",
+    "success": true,
+    "judge_raw_output": "YES. The user's intent to search for \"top 10 movies of 2024\" and click on the first link was met, as the page shows a list titled \"Best 20 Movies of 2024\" on IMDb, which is a relevant and appropriate result.",
+    "total_steps": 23,
+    "timestamp": "2026-01-20T00:02:05.222922",
+    "final_screenshot": "logs/T8_20260120_000004/judge_final_state.png"
+}
